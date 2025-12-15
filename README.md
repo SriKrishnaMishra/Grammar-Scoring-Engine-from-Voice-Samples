@@ -1,27 +1,43 @@
-# Grammar-Scoring-Engine-from-Voice-Samples
-# -Grammar-Scoring-Engine-from-Voice-Samples
+# Grammar Scoring Engine from Voice Samples
 
-### Usage
-- Open and run the notebook `grammar-scoring-engine-from-voice-samples.ipynb` to see data preprocessing, transcription examples, and scoring logic.
-- Place your WAV/MP3 files in `Sound Recordings/` and update the notebook to point at those files.
+A small project to evaluate spoken English grammar from voice recordings. The repository contains recorded audio samples and a notebook to preprocess audio, transcribe speech, and compute grammar scoring.
+
+## Features
+- Speech data stored in Sound Recordings/
+- Notebook analysis: grammar-scoring-engine-from-voice-samples.ipynb
+- Simple pipeline: audio → transcription → grammar scoring
+- Easy to extend to other ASR backends
+
+## Getting Started
+
+### Prerequisites
+- Python 3.8+ (for running the notebook)
+- pip or conda
+- Git
+
+### Quick start
+1. Clone the repo:
+   - HTTPS: git clone https://github.com/<your-username>/Grammar-Scoring-Engine-from-Voice-Samples.git
+   - SSH: git clone git@github.com:<your-username>/Grammar-Scoring-Engine-from-Voice-Samples.git
+2. Open grammar-scoring-engine-from-voice-samples.ipynb in Jupyter/VS Code and run the cells.
+3. Put WAV/MP3 files in Sound Recordings/ for processing.
 
 ## Project Structure
-- `grammar-scoring-engine-from-voice-samples.ipynb` — main analysis notebook
-- `Sound Recordings/` — raw audio samples used for scoring
-- `README.md` — this file
+- grammar-scoring-engine-from-voice-samples.ipynb — main notebook
+- Sound Recordings/ — audio samples
+- README.md — project README
 
 ## How it works (high level)
-1. Audio preprocessing: resampling, trimming silence, normalizing volume.
-2. Transcription: sample audio passed to an ASR engine (configurable).
-3. Grammar scoring: compare transcribed text to expected text or run grammar checks and compute a score.
+1. Preprocess audio (resample, trim silence).
+2. Transcribe using an ASR engine.
+3. Compute grammar/pronunciation score from transcripts.
 
 ## Contributing
-- Create an issue for feature requests or bugs.
-- Fork, create a feature branch, and open a pull request.
+- Open an issue for features/bugs.
+- Fork, create a branch, and open a pull request.
 
-## Licensing
-Add a license file if you intend to publish this project publicly.
+## License
+Add a LICENSE file if you want to publish this project.
 
 ## Contact
 Owner: SriKrishnaMishra
-"@ | Out-File -Encoding utf8 README.md
